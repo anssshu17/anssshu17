@@ -1,0 +1,26 @@
+-Hello, World! 👋 Welcome to my GitHub profile! I'm Anshu Raj, a data analyst enthusiast.
+
+-About Me 📊 Data science practitioner with expertise in machine learning, statistical analysis, and data visualization. 🌱 Currently diving deep into natural language processing and deep learning techniques. 🔭 Actively working on exciting projects ranging from predictive analytics to computer vision. 🎓 Hold a Bachelor's degree in information Technology from Hemvati Nandan Bahuguna Garhwal University.
+
+Get in Touch 📫 Feel free to reach out to me via email or LinkedIn. 💬 Let's connect and discuss anything related to data science, from algorithms to data ethics!
+
+My Favorite Technologies Python, MySQL, Excel, Power BI
+
+Fun Fact I believe that every dataset tells a story, and it's our job as data scientists to uncover its secrets!
+
+Thanks for stopping by! Let's unlock some data-driven insights together! 🚀
+
+<!--
+**anssshu17/anssshu17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
