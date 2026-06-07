@@ -4,7 +4,7 @@
 
 Get in Touch 📫 Feel free to reach out to me via email or LinkedIn. 💬 Let's connect and discuss anything related to data science, from algorithms to data ethics!
 
-My Favorite Technologies Python, SQL, Excel, Power BI.
+My Favorite Technologies Python, SQL, Excel, Power BI, Tableau, PostgreSQL.
 
 Fun Fact I believe that every dataset tells a story, and it's our job as data scientists to uncover its secrets!
 
